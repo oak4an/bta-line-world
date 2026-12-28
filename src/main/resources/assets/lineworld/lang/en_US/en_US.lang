@@ -1,0 +1,14 @@
+worldType.lineworld.name=Line World
+worldType.lineworld.desc=A normal world, only three blocks wide.
+worldType.lineworld.nether.name=Line World Nether
+worldType.lineworld.nether.desc=The Nether, only three blocks wide.
+worldType.lineworld.drift.name=Line World Drift
+worldType.lineworld.drift.desc=The Drift, only three blocks wide.
+worldType.lineworld.walled.name=Line World (Walled)
+worldType.lineworld.walled.desc=Three blocks wide, closed in by invisible barriers.
+worldType.lineworld.walled.nether.name=Line World Nether (Walled)
+worldType.lineworld.walled.nether.desc=The Nether, three blocks wide and walled.
+worldType.lineworld.walled.drift.name=Line World Drift (Walled)
+worldType.lineworld.walled.drift.desc=The Drift, three blocks wide and walled.
+tile.lineworld.barrier.name=Barrier
+tile.lineworld.barrier.desc=Invisible wall.

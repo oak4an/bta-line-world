@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "lineworld",
+  "version": "${version}",
+  "name": "Line World",
+  "description": "A normal Better than Adventure world, only three blocks wide.",
+  "authors": ["oak4an"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["oak4an.lineworld.LineWorldMod"],
+    "client": ["oak4an.lineworld.client.LineWorldClient"]
+  },
+  "mixins": ["lineworld.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${fabricloader}",
+    "minecraft": "*",
+    "halplibe": ">=6.2.0",
+    "java": ">=${java}"
+  }
+}
